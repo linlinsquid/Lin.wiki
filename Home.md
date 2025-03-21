@@ -1,4 +1,4 @@
-# Welcome to [Your Project Name] Wiki!
+# Welcome to SH Wiki!
 
 This Wiki contains important documentation for our project, including meeting notes, task tracking, and development progress.
 
