@@ -1,7 +1,6 @@
 # Industry Partner Meeting - Preparation
 
-## Meeting Date: [19/03/2025]
-
+Meeting Date: [19/03/2025]
 **Attendees:**
 - HaiCheng Wu
 - Xibin Liu
